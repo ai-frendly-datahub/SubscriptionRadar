@@ -1,13 +1,13 @@
 {
   "category": "subscription",
-  "generated_at": "2026-12-10T00:44:31.775030+00:00",
+  "generated_at": "2026-12-11T03:13:18.845911+00:00",
   "scope_note": "Official pricing pages and notices are tracked separately from broad tech/media/community feeds. Broad rows require plan, price, billing, or provider-level subscription evidence before they enter reports.",
   "summary": {
     "total_sources": 51,
     "enabled_sources": 41,
     "tracked_sources": 21,
-    "fresh_sources": 11,
-    "quiet_sources": 2,
+    "fresh_sources": 12,
+    "quiet_sources": 1,
     "stale_sources": 0,
     "missing_sources": 4,
     "missing_event_sources": 0,
@@ -17,24 +17,24 @@
     "collection_error_count": 0,
     "pricing_page_snapshot_events": 5,
     "plan_change_notice_events": 3,
-    "app_store_ranking_events": 11,
-    "churn_proxy_events": 8,
-    "subscription_signal_event_count": 27,
+    "app_store_ranking_events": 13,
+    "churn_proxy_events": 9,
+    "subscription_signal_event_count": 30,
     "official_pricing_page_event_count": 5,
     "community_churn_proxy_event_count": 0,
     "plan_canonical_key_present_count": 8,
     "vendor_proxy_key_count": 0,
     "price_amount_present_count": 4,
-    "currency_present_count": 11,
-    "change_type_present_count": 5,
-    "app_ranking_key_present_count": 11,
-    "churn_metric_present_count": 5,
+    "currency_present_count": 12,
+    "change_type_present_count": 6,
+    "app_ranking_key_present_count": 13,
+    "churn_metric_present_count": 7,
     "missing_canonical_key_count": 0,
-    "event_required_field_gap_count": 5,
+    "event_required_field_gap_count": 4,
     "tracked_source_gap_count": 4,
     "missing_event_model_count": 0,
     "source_backlog_candidate_count": 4,
-    "daily_review_item_count": 12
+    "daily_review_item_count": 11
   },
   "sources": [
     {
@@ -51,7 +51,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "quiet_when_no_items": false,
-      "article_count": 3,
+      "article_count": 2,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -107,7 +107,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "quiet_when_no_items": false,
-      "article_count": 8,
+      "article_count": 9,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -219,7 +219,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "quiet_when_no_items": false,
-      "article_count": 2,
+      "article_count": 3,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -247,7 +247,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "quiet_when_no_items": false,
-      "article_count": 5,
+      "article_count": 7,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -277,19 +277,20 @@
       "quiet_when_no_items": false,
       "article_count": 8,
       "event_count": 8,
-      "latest_event_at": "2026-12-09T11:21:17+00:00",
-      "age_days": 0.56,
-      "latest_title": "HubSpot Charges $10 a Meeting. Ours Cost $514. And 10K Took 1,600 Hours to Build: The Agents #020",
-      "latest_url": "https://www.saastr.com/hubspot-charges-10-a-meeting-ours-cost-514-and-10k-took-1600-hours-to-build-the-agents-020",
+      "latest_event_at": "2026-12-10T06:00:20+00:00",
+      "age_days": 0.88,
+      "latest_title": "5 Interesting Learnings from Shopify at a $15 Billion Run-Rate: 32% Growth, 22% Free Cash Flow Margins, and Payments Grew 35%",
+      "latest_url": "https://www.saastr.com/5-interesting-learnings-from-shopify-at-a-15-billion-run-rate-32-growth-22-free-cash-flow-margins-and-a-9-stock-drop-on-a-0-8-miss",
       "latest_provider": [],
       "latest_price": [
-        "cost"
+        "free",
+        "revenue"
       ],
       "latest_plan_change": [],
       "latest_source_signal": [
         "churn_proxy"
       ],
-      "latest_canonical_key": "churn_proxy:saastr:price_point",
+      "latest_canonical_key": "churn_proxy:saastr:growth_rate_percent",
       "latest_required_field_gaps": [],
       "errors": []
     },
@@ -391,7 +392,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "quiet_when_no_items": false,
-      "article_count": 0,
+      "article_count": 1,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -545,15 +546,14 @@
       "freshness_sla_days": 7.0,
       "status": "fresh",
       "quiet_when_no_items": false,
-      "article_count": 6,
-      "event_count": 6,
-      "latest_event_at": "2026-12-10T00:43:48+00:00",
+      "article_count": 7,
+      "event_count": 7,
+      "latest_event_at": "2026-12-11T03:11:53+00:00",
       "age_days": 0.0,
-      "latest_title": "ChatGPT ranks #4 in US App Store Top Free Apps",
-      "latest_url": "https://apps.apple.com/us/app/chatgpt/id6448311069",
+      "latest_title": "Claude Duet by Anthropic ranks #6 in US App Store Top Free Apps",
+      "latest_url": "https://apps.apple.com/us/app/claude-duet-by-anthropic/id6803276000",
       "latest_provider": [
-        "openai",
-        "chatgpt"
+        "claude"
       ],
       "latest_price": [
         "free"
@@ -562,7 +562,7 @@
       "latest_source_signal": [
         "app_store_ranking"
       ],
-      "latest_canonical_key": "app_store:us:top_free_apps:6448311069",
+      "latest_canonical_key": "app_store:us:top_free_apps:6803276000",
       "latest_required_field_gaps": [],
       "errors": []
     },
@@ -582,15 +582,13 @@
       "freshness_sla_days": 7.0,
       "status": "fresh",
       "quiet_when_no_items": false,
-      "article_count": 5,
-      "event_count": 5,
-      "latest_event_at": "2026-12-10T00:43:48+00:00",
+      "article_count": 6,
+      "event_count": 6,
+      "latest_event_at": "2026-12-11T03:12:24+00:00",
       "age_days": 0.0,
-      "latest_title": "Google Gemini ranks #5 in KR App Store Top Free Apps",
-      "latest_url": "https://apps.apple.com/kr/app/google-gemini/id6477489729",
-      "latest_provider": [
-        "gemini"
-      ],
+      "latest_title": "운전면허 PLUS - 운전면허 필기시험(2026최신판) ranks #21 in KR App Store Top Free Apps",
+      "latest_url": "https://apps.apple.com/kr/app/%EC%9A%B4%EC%A0%84%EB%A9%B4%ED%97%88-plus-%EC%9A%B4%EC%A0%84%EB%A9%B4%ED%97%88-%ED%95%84%EA%B8%B0%EC%8B%9C%ED%97%98-2026%EC%B5%9C%EC%8B%A0%ED%8C%90/id644223359",
+      "latest_provider": [],
       "latest_price": [
         "free"
       ],
@@ -598,7 +596,7 @@
       "latest_source_signal": [
         "app_store_ranking"
       ],
-      "latest_canonical_key": "app_store:kr:top_free_apps:6477489729",
+      "latest_canonical_key": "app_store:kr:top_free_apps:644223359",
       "latest_required_field_gaps": [],
       "errors": []
     },
@@ -622,7 +620,7 @@
       "quiet_when_no_items": false,
       "article_count": 1,
       "event_count": 1,
-      "latest_event_at": "2026-12-10T00:43:50.217736+00:00",
+      "latest_event_at": "2026-12-11T03:12:25.699346+00:00",
       "age_days": 0.0,
       "latest_title": "Plans and Pricing | Netflix Help Center",
       "latest_url": "https://www.netflix.com/pricing",
@@ -670,7 +668,7 @@
       "quiet_when_no_items": false,
       "article_count": 1,
       "event_count": 1,
-      "latest_event_at": "2026-12-10T00:43:53.756352+00:00",
+      "latest_event_at": "2026-12-11T03:12:31.523024+00:00",
       "age_days": 0.0,
       "latest_title": "Spotify Premium (USA) - Try 3 months for $0",
       "latest_url": "https://www.spotify.com/premium",
@@ -683,7 +681,9 @@
         "free",
         "premium"
       ],
-      "latest_plan_change": [],
+      "latest_plan_change": [
+        "ad-supported"
+      ],
       "latest_source_signal": [
         "billing",
         "plan_change",
@@ -714,7 +714,7 @@
       "article_count": 1,
       "event_count": 1,
       "latest_event_at": "2026-12-10T00:43:57.486164+00:00",
-      "age_days": 0.0,
+      "age_days": 1.1,
       "latest_title": "Apple One - Apple",
       "latest_url": "https://www.apple.com/apple-one",
       "latest_provider": [
@@ -760,7 +760,7 @@
       "quiet_when_no_items": false,
       "article_count": 1,
       "event_count": 1,
-      "latest_event_at": "2026-12-10T00:44:02.322628+00:00",
+      "latest_event_at": "2026-12-11T03:12:55.894685+00:00",
       "age_days": 0.0,
       "latest_title": "Notion Pricing Plans: Free, Plus, Business, & Enterprise.",
       "latest_url": "https://www.notion.com/pricing",
@@ -804,7 +804,7 @@
       "quiet_when_no_items": false,
       "article_count": 1,
       "event_count": 1,
-      "latest_event_at": "2026-12-10T00:44:06.826027+00:00",
+      "latest_event_at": "2026-12-11T03:13:00.217757+00:00",
       "age_days": 0.0,
       "latest_title": "Basecamp — Pricing",
       "latest_url": "https://basecamp.com/pricing",
@@ -873,7 +873,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "quiet_when_no_items": false,
-      "article_count": 0,
+      "article_count": 1,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -963,7 +963,7 @@
       "quiet_when_no_items": false,
       "article_count": 1,
       "event_count": 1,
-      "latest_event_at": "2026-12-10T00:44:11.899293+00:00",
+      "latest_event_at": "2026-12-11T03:13:04.317791+00:00",
       "age_days": 0.0,
       "latest_title": "고객센터 | TVING",
       "latest_url": "https://www.tving.com/help/notice",
@@ -1001,7 +1001,7 @@
       "quiet_when_no_items": false,
       "article_count": 1,
       "event_count": 1,
-      "latest_event_at": "2026-12-10T00:44:19.050559+00:00",
+      "latest_event_at": "2026-12-11T03:13:08.344350+00:00",
       "age_days": 0.0,
       "latest_title": "Wavve(웨이브)",
       "latest_url": "https://www.wavve.com/notice",
@@ -1072,7 +1072,7 @@
       "quiet_when_no_items": false,
       "article_count": 1,
       "event_count": 1,
-      "latest_event_at": "2026-12-10T00:44:25.690190+00:00",
+      "latest_event_at": "2026-12-11T03:13:12.842910+00:00",
       "age_days": 0.0,
       "latest_title": "공지사항 | 밀리의서재",
       "latest_url": "https://www.millie.co.kr/v3/customer/notice",
@@ -1445,19 +1445,29 @@
       "tracked": true,
       "event_model": "churn_proxy",
       "freshness_sla_days": 30.0,
-      "status": "quiet",
+      "status": "fresh",
       "quiet_when_no_items": true,
-      "article_count": 0,
-      "event_count": 0,
-      "latest_event_at": null,
-      "age_days": null,
-      "latest_title": "",
-      "latest_url": "",
-      "latest_provider": [],
-      "latest_price": [],
+      "article_count": 1,
+      "event_count": 1,
+      "latest_event_at": "2026-12-10T04:00:00+00:00",
+      "age_days": 0.97,
+      "latest_title": "SaaS Customer Discovery: 100 Interviews to $1M ARR",
+      "latest_url": "https://saasclub.io/502",
+      "latest_provider": [
+        "slack"
+      ],
+      "latest_price": [
+        "price",
+        "charge",
+        "free",
+        "paid",
+        "revenue"
+      ],
       "latest_plan_change": [],
-      "latest_source_signal": [],
-      "latest_canonical_key": "",
+      "latest_source_signal": [
+        "churn_proxy"
+      ],
+      "latest_canonical_key": "churn_proxy:slack:arr",
       "latest_required_field_gaps": [],
       "errors": []
     },
@@ -1475,7 +1485,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "quiet_when_no_items": false,
-      "article_count": 10,
+      "article_count": 11,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -1587,7 +1597,7 @@
       "freshness_sla_days": null,
       "status": "not_tracked",
       "quiet_when_no_items": false,
-      "article_count": 5,
+      "article_count": 3,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -1647,7 +1657,7 @@
       "title": "공지사항 | 밀리의서재",
       "url": "https://www.millie.co.kr/v3/customer/notice",
       "source_url": "https://www.millie.co.kr/v3/customer/notice",
-      "event_at": "2026-12-10T00:44:25.690190+00:00",
+      "event_at": "2026-12-11T03:13:12.842910+00:00",
       "subscription": [],
       "price": [],
       "plan_change": [],
@@ -1679,7 +1689,7 @@
       "metric_value": null,
       "canonical_key": "subscription_plan:millie:service-notice:krw",
       "canonical_key_status": "complete",
-      "event_key": "plan_change_notice:855bacbefe5c:20261210",
+      "event_key": "plan_change_notice:855bacbefe5c:20261211",
       "required_field_proxy": {
         "vendor_id": true,
         "plan_id": true,
@@ -1704,7 +1714,7 @@
       "title": "Wavve(웨이브)",
       "url": "https://www.wavve.com/notice",
       "source_url": "https://www.wavve.com/notice",
-      "event_at": "2026-12-10T00:44:19.050559+00:00",
+      "event_at": "2026-12-11T03:13:08.344350+00:00",
       "subscription": [],
       "price": [],
       "plan_change": [],
@@ -1737,7 +1747,7 @@
       "metric_value": 8.0,
       "canonical_key": "subscription_plan:wavve:service-notice",
       "canonical_key_status": "complete",
-      "event_key": "plan_change_notice:35414840e70d:20261210",
+      "event_key": "plan_change_notice:35414840e70d:20261211",
       "required_field_proxy": {
         "vendor_id": true,
         "plan_id": true,
@@ -1762,7 +1772,7 @@
       "title": "고객센터 | TVING",
       "url": "https://www.tving.com/help/notice",
       "source_url": "https://www.tving.com/help/notice",
-      "event_at": "2026-12-10T00:44:11.899293+00:00",
+      "event_at": "2026-12-11T03:13:04.317791+00:00",
       "subscription": [],
       "price": [],
       "plan_change": [],
@@ -1796,7 +1806,7 @@
       "metric_value": null,
       "canonical_key": "subscription_plan:tving:service-notice",
       "canonical_key_status": "complete",
-      "event_key": "plan_change_notice:7935122117bf:20261210",
+      "event_key": "plan_change_notice:7935122117bf:20261211",
       "required_field_proxy": {
         "vendor_id": true,
         "plan_id": true,
@@ -1821,7 +1831,7 @@
       "title": "Basecamp — Pricing",
       "url": "https://basecamp.com/pricing",
       "source_url": "https://basecamp.com/pricing",
-      "event_at": "2026-12-10T00:44:06.826027+00:00",
+      "event_at": "2026-12-11T03:13:00.217757+00:00",
       "subscription": [
         "subscribe"
       ],
@@ -1857,7 +1867,7 @@
       "metric_value": null,
       "canonical_key": "subscription_plan:basecamp:pricing-catalog",
       "canonical_key_status": "complete",
-      "event_key": "pricing_page_snapshot:c3524e8b0b66:20261210",
+      "event_key": "pricing_page_snapshot:c3524e8b0b66:20261211",
       "required_field_proxy": {
         "vendor_id": true,
         "plan_id": true,
@@ -1886,7 +1896,7 @@
       "title": "Notion Pricing Plans: Free, Plus, Business, & Enterprise.",
       "url": "https://www.notion.com/pricing",
       "source_url": "https://www.notion.com/pricing",
-      "event_at": "2026-12-10T00:44:02.322628+00:00",
+      "event_at": "2026-12-11T03:12:55.894685+00:00",
       "subscription": [
         "plans",
         "monthly",
@@ -1932,13 +1942,833 @@
       "metric_value": 20.0,
       "canonical_key": "subscription_plan:notion:pricing-catalog:usd",
       "canonical_key_status": "complete",
-      "event_key": "pricing_page_snapshot:ff7343d3dcf2:20261210",
+      "event_key": "pricing_page_snapshot:ff7343d3dcf2:20261211",
       "required_field_proxy": {
         "vendor_id": true,
         "plan_id": true,
         "price": true,
         "currency": true,
         "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "Spotify Premium Pricing",
+      "source_type": "browser",
+      "trust_tier": "T1_official",
+      "content_type": "pricing",
+      "collection_tier": "C3_html_js",
+      "producer_role": "vendor",
+      "info_purpose": [
+        "pricing",
+        "plan_change",
+        "billing"
+      ],
+      "event_model": "pricing_page_snapshot",
+      "title": "Spotify Premium (USA) - Try 3 months for $0",
+      "url": "https://www.spotify.com/premium",
+      "source_url": "https://www.spotify.com/premium",
+      "event_at": "2026-12-11T03:12:31.523024+00:00",
+      "subscription": [
+        "subscriber",
+        "plan",
+        "plans",
+        "cancel",
+        "premium",
+        "ad-free"
+      ],
+      "price": [
+        "free",
+        "premium"
+      ],
+      "plan_change": [
+        "ad-supported"
+      ],
+      "billing_policy": [],
+      "provider": [
+        "spotify",
+        "hulu",
+        "peloton"
+      ],
+      "service_type": [],
+      "source_signal": [
+        "billing",
+        "plan_change",
+        "pricing"
+      ],
+      "vendor_id": "spotify",
+      "vendor_name": "Spotify",
+      "plan_id": "premium",
+      "plan_name": "Premium",
+      "billing_cycle": "",
+      "region": "",
+      "currency": "USD",
+      "price_amount": 0.0,
+      "change_type": "ad-supported",
+      "effective_date": "",
+      "app_id": "",
+      "rank": null,
+      "market": "",
+      "app_category": "",
+      "metric_name": "churn_proxy",
+      "metric_value": null,
+      "canonical_key": "subscription_plan:spotify:premium:usd",
+      "canonical_key_status": "complete",
+      "event_key": "pricing_page_snapshot:b724abf3e887:20261211",
+      "required_field_proxy": {
+        "vendor_id": true,
+        "plan_id": true,
+        "price": true,
+        "currency": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "Netflix Plans & Pricing",
+      "source_type": "browser",
+      "trust_tier": "T1_official",
+      "content_type": "pricing",
+      "collection_tier": "C3_html_js",
+      "producer_role": "vendor",
+      "info_purpose": [
+        "pricing",
+        "plan_change",
+        "billing"
+      ],
+      "event_model": "pricing_page_snapshot",
+      "title": "Plans and Pricing | Netflix Help Center",
+      "url": "https://www.netflix.com/pricing",
+      "source_url": "https://www.netflix.com/pricing",
+      "event_at": "2026-12-11T03:12:25.699346+00:00",
+      "subscription": [
+        "plan",
+        "plans",
+        "membership",
+        "member",
+        "cancel",
+        "monthly",
+        "annual",
+        "premium",
+        "ad-free"
+      ],
+      "price": [
+        "price",
+        "pricing",
+        "payment",
+        "billing",
+        "free",
+        "paid",
+        "premium"
+      ],
+      "plan_change": [
+        "ad-supported"
+      ],
+      "billing_policy": [
+        "billing"
+      ],
+      "provider": [
+        "netflix"
+      ],
+      "service_type": [],
+      "source_signal": [
+        "billing",
+        "plan_change",
+        "pricing"
+      ],
+      "vendor_id": "netflix",
+      "vendor_name": "Netflix",
+      "plan_id": "pricing-catalog",
+      "plan_name": "Pricing catalog",
+      "billing_cycle": "monthly",
+      "region": "",
+      "currency": "USD",
+      "price_amount": 8.99,
+      "change_type": "ad-supported",
+      "effective_date": "",
+      "app_id": "",
+      "rank": null,
+      "market": "",
+      "app_category": "",
+      "metric_name": "price_point",
+      "metric_value": 8.99,
+      "canonical_key": "subscription_plan:netflix:pricing-catalog:usd",
+      "canonical_key_status": "complete",
+      "event_key": "pricing_page_snapshot:6a584f76d3e3:20261211",
+      "required_field_proxy": {
+        "vendor_id": true,
+        "plan_id": true,
+        "price": true,
+        "currency": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "Apple App Store Top Free KR",
+      "source_type": "json",
+      "trust_tier": "T1_official",
+      "content_type": "ranking",
+      "collection_tier": "C4_api",
+      "producer_role": "marketplace",
+      "info_purpose": [
+        "app_store_ranking"
+      ],
+      "event_model": "app_store_ranking",
+      "title": "운전면허 PLUS - 운전면허 필기시험(2026최신판) ranks #21 in KR App Store Top Free Apps",
+      "url": "https://apps.apple.com/kr/app/%EC%9A%B4%EC%A0%84%EB%A9%B4%ED%97%88-plus-%EC%9A%B4%EC%A0%84%EB%A9%B4%ED%97%88-%ED%95%84%EA%B8%B0%EC%8B%9C%ED%97%98-2026%EC%B5%9C%EC%8B%A0%ED%8C%90/id644223359",
+      "source_url": "https://apps.apple.com/kr/app/%EC%9A%B4%EC%A0%84%EB%A9%B4%ED%97%88-plus-%EC%9A%B4%EC%A0%84%EB%A9%B4%ED%97%88-%ED%95%84%EA%B8%B0%EC%8B%9C%ED%97%98-2026%EC%B5%9C%EC%8B%A0%ED%8C%90/id644223359",
+      "event_at": "2026-12-11T03:12:24+00:00",
+      "subscription": [
+        "plus"
+      ],
+      "price": [
+        "free"
+      ],
+      "plan_change": [],
+      "billing_policy": [],
+      "provider": [],
+      "service_type": [],
+      "source_signal": [
+        "app_store_ranking"
+      ],
+      "vendor_id": "adrock-advertainment",
+      "vendor_name": "Adrock Advertainment",
+      "plan_id": "",
+      "plan_name": "",
+      "billing_cycle": "",
+      "region": "",
+      "currency": "",
+      "price_amount": null,
+      "change_type": "",
+      "effective_date": "",
+      "app_id": "644223359",
+      "rank": 21,
+      "market": "KR",
+      "app_category": "top_free_apps",
+      "metric_name": "percentage",
+      "metric_value": 4.0,
+      "canonical_key": "app_store:kr:top_free_apps:644223359",
+      "canonical_key_status": "complete",
+      "event_key": "app_store_ranking:7c11c5611df5:20261211",
+      "required_field_proxy": {
+        "app_id": true,
+        "rank": true,
+        "market": true,
+        "category": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "Apple App Store Top Free KR",
+      "source_type": "json",
+      "trust_tier": "T1_official",
+      "content_type": "ranking",
+      "collection_tier": "C4_api",
+      "producer_role": "marketplace",
+      "info_purpose": [
+        "app_store_ranking"
+      ],
+      "event_model": "app_store_ranking",
+      "title": "Claude by Anthropic ranks #5 in KR App Store Top Free Apps",
+      "url": "https://apps.apple.com/kr/app/claude-by-anthropic/id6473753684",
+      "source_url": "https://apps.apple.com/kr/app/claude-by-anthropic/id6473753684",
+      "event_at": "2026-12-11T03:12:24+00:00",
+      "subscription": [],
+      "price": [
+        "free"
+      ],
+      "plan_change": [],
+      "billing_policy": [],
+      "provider": [
+        "claude"
+      ],
+      "service_type": [],
+      "source_signal": [
+        "app_store_ranking"
+      ],
+      "vendor_id": "anthropic-pbc",
+      "vendor_name": "Anthropic PBC",
+      "plan_id": "",
+      "plan_name": "",
+      "billing_cycle": "",
+      "region": "",
+      "currency": "",
+      "price_amount": null,
+      "change_type": "",
+      "effective_date": "",
+      "app_id": "6473753684",
+      "rank": 5,
+      "market": "KR",
+      "app_category": "top_free_apps",
+      "metric_name": "churn_proxy",
+      "metric_value": null,
+      "canonical_key": "app_store:kr:top_free_apps:6473753684",
+      "canonical_key_status": "complete",
+      "event_key": "app_store_ranking:6ff32535ce98:20261211",
+      "required_field_proxy": {
+        "app_id": true,
+        "rank": true,
+        "market": true,
+        "category": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "Apple App Store Top Free KR",
+      "source_type": "json",
+      "trust_tier": "T1_official",
+      "content_type": "ranking",
+      "collection_tier": "C4_api",
+      "producer_role": "marketplace",
+      "info_purpose": [
+        "app_store_ranking"
+      ],
+      "event_model": "app_store_ranking",
+      "title": "Claude Duet by Anthropic ranks #6 in KR App Store Top Free Apps",
+      "url": "https://apps.apple.com/kr/app/claude-duet-by-anthropic/id6803276000",
+      "source_url": "https://apps.apple.com/kr/app/claude-duet-by-anthropic/id6803276000",
+      "event_at": "2026-12-11T03:12:24+00:00",
+      "subscription": [],
+      "price": [
+        "free"
+      ],
+      "plan_change": [],
+      "billing_policy": [],
+      "provider": [
+        "claude"
+      ],
+      "service_type": [],
+      "source_signal": [
+        "app_store_ranking"
+      ],
+      "vendor_id": "anthropic-pbc",
+      "vendor_name": "Anthropic PBC",
+      "plan_id": "",
+      "plan_name": "",
+      "billing_cycle": "",
+      "region": "",
+      "currency": "",
+      "price_amount": null,
+      "change_type": "",
+      "effective_date": "",
+      "app_id": "6803276000",
+      "rank": 6,
+      "market": "KR",
+      "app_category": "top_free_apps",
+      "metric_name": "churn_proxy",
+      "metric_value": null,
+      "canonical_key": "app_store:kr:top_free_apps:6803276000",
+      "canonical_key_status": "complete",
+      "event_key": "app_store_ranking:c7c1cb9e7908:20261211",
+      "required_field_proxy": {
+        "app_id": true,
+        "rank": true,
+        "market": true,
+        "category": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "Apple App Store Top Free KR",
+      "source_type": "json",
+      "trust_tier": "T1_official",
+      "content_type": "ranking",
+      "collection_tier": "C4_api",
+      "producer_role": "marketplace",
+      "info_purpose": [
+        "app_store_ranking"
+      ],
+      "event_model": "app_store_ranking",
+      "title": "Google Gemini ranks #9 in KR App Store Top Free Apps",
+      "url": "https://apps.apple.com/kr/app/google-gemini/id6477489729",
+      "source_url": "https://apps.apple.com/kr/app/google-gemini/id6477489729",
+      "event_at": "2026-12-11T03:12:24+00:00",
+      "subscription": [],
+      "price": [
+        "free"
+      ],
+      "plan_change": [],
+      "billing_policy": [],
+      "provider": [
+        "gemini"
+      ],
+      "service_type": [],
+      "source_signal": [
+        "app_store_ranking"
+      ],
+      "vendor_id": "google",
+      "vendor_name": "Google",
+      "plan_id": "",
+      "plan_name": "",
+      "billing_cycle": "",
+      "region": "",
+      "currency": "",
+      "price_amount": null,
+      "change_type": "",
+      "effective_date": "",
+      "app_id": "6477489729",
+      "rank": 9,
+      "market": "KR",
+      "app_category": "top_free_apps",
+      "metric_name": "churn_proxy",
+      "metric_value": null,
+      "canonical_key": "app_store:kr:top_free_apps:6477489729",
+      "canonical_key_status": "complete",
+      "event_key": "app_store_ranking:1e242c194ab6:20261211",
+      "required_field_proxy": {
+        "app_id": true,
+        "rank": true,
+        "market": true,
+        "category": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "Apple App Store Top Free KR",
+      "source_type": "json",
+      "trust_tier": "T1_official",
+      "content_type": "ranking",
+      "collection_tier": "C4_api",
+      "producer_role": "marketplace",
+      "info_purpose": [
+        "app_store_ranking"
+      ],
+      "event_model": "app_store_ranking",
+      "title": "ChatGPT ranks #14 in KR App Store Top Free Apps",
+      "url": "https://apps.apple.com/kr/app/chatgpt/id6448311069",
+      "source_url": "https://apps.apple.com/kr/app/chatgpt/id6448311069",
+      "event_at": "2026-12-11T03:12:24+00:00",
+      "subscription": [],
+      "price": [
+        "free"
+      ],
+      "plan_change": [],
+      "billing_policy": [],
+      "provider": [
+        "openai",
+        "chatgpt"
+      ],
+      "service_type": [],
+      "source_signal": [
+        "app_store_ranking"
+      ],
+      "vendor_id": "openai-opco-llc",
+      "vendor_name": "OpenAI OpCo, LLC",
+      "plan_id": "",
+      "plan_name": "",
+      "billing_cycle": "",
+      "region": "",
+      "currency": "",
+      "price_amount": null,
+      "change_type": "",
+      "effective_date": "",
+      "app_id": "6448311069",
+      "rank": 14,
+      "market": "KR",
+      "app_category": "top_free_apps",
+      "metric_name": "churn_proxy",
+      "metric_value": null,
+      "canonical_key": "app_store:kr:top_free_apps:6448311069",
+      "canonical_key_status": "complete",
+      "event_key": "app_store_ranking:e4604ef87f10:20261211",
+      "required_field_proxy": {
+        "app_id": true,
+        "rank": true,
+        "market": true,
+        "category": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "Apple App Store Top Free US",
+      "source_type": "json",
+      "trust_tier": "T1_official",
+      "content_type": "ranking",
+      "collection_tier": "C4_api",
+      "producer_role": "marketplace",
+      "info_purpose": [
+        "app_store_ranking"
+      ],
+      "event_model": "app_store_ranking",
+      "title": "Claude Duet by Anthropic ranks #6 in US App Store Top Free Apps",
+      "url": "https://apps.apple.com/us/app/claude-duet-by-anthropic/id6803276000",
+      "source_url": "https://apps.apple.com/us/app/claude-duet-by-anthropic/id6803276000",
+      "event_at": "2026-12-11T03:11:53+00:00",
+      "subscription": [],
+      "price": [
+        "free"
+      ],
+      "plan_change": [],
+      "billing_policy": [],
+      "provider": [
+        "claude"
+      ],
+      "service_type": [],
+      "source_signal": [
+        "app_store_ranking"
+      ],
+      "vendor_id": "anthropic-pbc",
+      "vendor_name": "Anthropic PBC",
+      "plan_id": "",
+      "plan_name": "",
+      "billing_cycle": "",
+      "region": "",
+      "currency": "",
+      "price_amount": null,
+      "change_type": "",
+      "effective_date": "",
+      "app_id": "6803276000",
+      "rank": 6,
+      "market": "US",
+      "app_category": "top_free_apps",
+      "metric_name": "churn_proxy",
+      "metric_value": null,
+      "canonical_key": "app_store:us:top_free_apps:6803276000",
+      "canonical_key_status": "complete",
+      "event_key": "app_store_ranking:daa7a5b2f67b:20261211",
+      "required_field_proxy": {
+        "app_id": true,
+        "rank": true,
+        "market": true,
+        "category": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "Apple App Store Top Free US",
+      "source_type": "json",
+      "trust_tier": "T1_official",
+      "content_type": "ranking",
+      "collection_tier": "C4_api",
+      "producer_role": "marketplace",
+      "info_purpose": [
+        "app_store_ranking"
+      ],
+      "event_model": "app_store_ranking",
+      "title": "ChatGPT ranks #4 in US App Store Top Free Apps",
+      "url": "https://apps.apple.com/us/app/chatgpt/id6448311069",
+      "source_url": "https://apps.apple.com/us/app/chatgpt/id6448311069",
+      "event_at": "2026-12-11T03:11:53+00:00",
+      "subscription": [],
+      "price": [
+        "free"
+      ],
+      "plan_change": [],
+      "billing_policy": [],
+      "provider": [
+        "openai",
+        "chatgpt"
+      ],
+      "service_type": [],
+      "source_signal": [
+        "app_store_ranking"
+      ],
+      "vendor_id": "openai-opco-llc",
+      "vendor_name": "OpenAI OpCo, LLC",
+      "plan_id": "",
+      "plan_name": "",
+      "billing_cycle": "",
+      "region": "",
+      "currency": "",
+      "price_amount": null,
+      "change_type": "",
+      "effective_date": "",
+      "app_id": "6448311069",
+      "rank": 4,
+      "market": "US",
+      "app_category": "top_free_apps",
+      "metric_name": "churn_proxy",
+      "metric_value": null,
+      "canonical_key": "app_store:us:top_free_apps:6448311069",
+      "canonical_key_status": "complete",
+      "event_key": "app_store_ranking:0387e9723012:20261211",
+      "required_field_proxy": {
+        "app_id": true,
+        "rank": true,
+        "market": true,
+        "category": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "Apple App Store Top Free US",
+      "source_type": "json",
+      "trust_tier": "T1_official",
+      "content_type": "ranking",
+      "collection_tier": "C4_api",
+      "producer_role": "marketplace",
+      "info_purpose": [
+        "app_store_ranking"
+      ],
+      "event_model": "app_store_ranking",
+      "title": "Claude by Anthropic ranks #7 in US App Store Top Free Apps",
+      "url": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
+      "source_url": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
+      "event_at": "2026-12-11T03:11:53+00:00",
+      "subscription": [],
+      "price": [
+        "free"
+      ],
+      "plan_change": [],
+      "billing_policy": [],
+      "provider": [
+        "claude"
+      ],
+      "service_type": [],
+      "source_signal": [
+        "app_store_ranking"
+      ],
+      "vendor_id": "anthropic-pbc",
+      "vendor_name": "Anthropic PBC",
+      "plan_id": "",
+      "plan_name": "",
+      "billing_cycle": "",
+      "region": "",
+      "currency": "",
+      "price_amount": null,
+      "change_type": "",
+      "effective_date": "",
+      "app_id": "6473753684",
+      "rank": 7,
+      "market": "US",
+      "app_category": "top_free_apps",
+      "metric_name": "churn_proxy",
+      "metric_value": null,
+      "canonical_key": "app_store:us:top_free_apps:6473753684",
+      "canonical_key_status": "complete",
+      "event_key": "app_store_ranking:cb3005078007:20261211",
+      "required_field_proxy": {
+        "app_id": true,
+        "rank": true,
+        "market": true,
+        "category": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "Apple App Store Top Free US",
+      "source_type": "json",
+      "trust_tier": "T1_official",
+      "content_type": "ranking",
+      "collection_tier": "C4_api",
+      "producer_role": "marketplace",
+      "info_purpose": [
+        "app_store_ranking"
+      ],
+      "event_model": "app_store_ranking",
+      "title": "Google Gemini ranks #10 in US App Store Top Free Apps",
+      "url": "https://apps.apple.com/us/app/google-gemini/id6477489729",
+      "source_url": "https://apps.apple.com/us/app/google-gemini/id6477489729",
+      "event_at": "2026-12-11T03:11:53+00:00",
+      "subscription": [],
+      "price": [
+        "free"
+      ],
+      "plan_change": [],
+      "billing_policy": [],
+      "provider": [
+        "gemini"
+      ],
+      "service_type": [],
+      "source_signal": [
+        "app_store_ranking"
+      ],
+      "vendor_id": "google",
+      "vendor_name": "Google",
+      "plan_id": "",
+      "plan_name": "",
+      "billing_cycle": "",
+      "region": "",
+      "currency": "",
+      "price_amount": null,
+      "change_type": "",
+      "effective_date": "",
+      "app_id": "6477489729",
+      "rank": 10,
+      "market": "US",
+      "app_category": "top_free_apps",
+      "metric_name": "churn_proxy",
+      "metric_value": null,
+      "canonical_key": "app_store:us:top_free_apps:6477489729",
+      "canonical_key_status": "complete",
+      "event_key": "app_store_ranking:9620d8775881:20261211",
+      "required_field_proxy": {
+        "app_id": true,
+        "rank": true,
+        "market": true,
+        "category": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "SaaStr",
+      "source_type": "rss",
+      "trust_tier": "T3_professional",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "churn_proxy",
+      "title": "5 Interesting Learnings from Shopify at a $15 Billion Run-Rate: 32% Growth, 22% Free Cash Flow Margins, and Payments Grew 35%",
+      "url": "https://www.saastr.com/5-interesting-learnings-from-shopify-at-a-15-billion-run-rate-32-growth-22-free-cash-flow-margins-and-a-9-stock-drop-on-a-0-8-miss",
+      "source_url": "https://www.saastr.com/5-interesting-learnings-from-shopify-at-a-15-billion-run-rate-32-growth-22-free-cash-flow-margins-and-a-9-stock-drop-on-a-0-8-miss",
+      "event_at": "2026-12-10T06:00:20+00:00",
+      "subscription": [],
+      "price": [
+        "free",
+        "revenue"
+      ],
+      "plan_change": [],
+      "billing_policy": [],
+      "provider": [],
+      "service_type": [],
+      "source_signal": [
+        "churn_proxy"
+      ],
+      "vendor_id": "saastr",
+      "vendor_name": "SaaStr",
+      "plan_id": "",
+      "plan_name": "",
+      "billing_cycle": "",
+      "region": "",
+      "currency": "USD",
+      "price_amount": null,
+      "change_type": "",
+      "effective_date": "",
+      "app_id": "",
+      "rank": null,
+      "market": "",
+      "app_category": "",
+      "metric_name": "growth_rate_percent",
+      "metric_value": 32.0,
+      "canonical_key": "churn_proxy:saastr:growth_rate_percent",
+      "canonical_key_status": "complete",
+      "event_key": "churn_proxy:7903e3fb460a:20261210",
+      "required_field_proxy": {
+        "vendor_id": true,
+        "metric_name": true,
+        "metric_value": true,
+        "source": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "SaaStr",
+      "source_type": "rss",
+      "trust_tier": "T3_professional",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "churn_proxy",
+      "title": "Adobe Says It Will Barely Grow at All Next Year. Is the Real SaaSpocalypse Still to Come?",
+      "url": "https://www.saastr.com/adobe-says-it-will-barely-grow-at-all-next-year-is-the-real-saaspocalypse-still-to-come",
+      "source_url": "https://www.saastr.com/adobe-says-it-will-barely-grow-at-all-next-year-is-the-real-saaspocalypse-still-to-come",
+      "event_at": "2026-12-10T04:00:47+00:00",
+      "subscription": [],
+      "price": [
+        "revenue"
+      ],
+      "plan_change": [],
+      "billing_policy": [],
+      "provider": [
+        "adobe"
+      ],
+      "service_type": [
+        "arr"
+      ],
+      "source_signal": [
+        "churn_proxy"
+      ],
+      "vendor_id": "adobe",
+      "vendor_name": "adobe",
+      "plan_id": "",
+      "plan_name": "",
+      "billing_cycle": "",
+      "region": "",
+      "currency": "USD",
+      "price_amount": null,
+      "change_type": "",
+      "effective_date": "",
+      "app_id": "",
+      "rank": null,
+      "market": "",
+      "app_category": "",
+      "metric_name": "growth_rate_percent",
+      "metric_value": 11.0,
+      "canonical_key": "churn_proxy:adobe:growth_rate_percent",
+      "canonical_key_status": "complete",
+      "event_key": "churn_proxy:15ee4eb068a6:20261210",
+      "required_field_proxy": {
+        "vendor_id": true,
+        "metric_name": true,
+        "metric_value": true,
+        "source": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "The SaaS Podcast",
+      "source_type": "rss",
+      "trust_tier": "T3_professional",
+      "content_type": "news",
+      "collection_tier": "C1_rss",
+      "producer_role": "",
+      "info_purpose": [],
+      "event_model": "churn_proxy",
+      "title": "SaaS Customer Discovery: 100 Interviews to $1M ARR",
+      "url": "https://saasclub.io/502",
+      "source_url": "https://saasclub.io/502",
+      "event_at": "2026-12-10T04:00:00+00:00",
+      "subscription": [
+        "plus"
+      ],
+      "price": [
+        "price",
+        "charge",
+        "free",
+        "paid",
+        "revenue"
+      ],
+      "plan_change": [],
+      "billing_policy": [
+        "charge"
+      ],
+      "provider": [
+        "slack"
+      ],
+      "service_type": [
+        "saas",
+        "arr"
+      ],
+      "source_signal": [
+        "churn_proxy"
+      ],
+      "vendor_id": "slack",
+      "vendor_name": "slack",
+      "plan_id": "",
+      "plan_name": "",
+      "billing_cycle": "",
+      "region": "",
+      "currency": "USD",
+      "price_amount": null,
+      "change_type": "",
+      "effective_date": "",
+      "app_id": "",
+      "rank": null,
+      "market": "",
+      "app_category": "",
+      "metric_name": "arr",
+      "metric_value": 1000000.0,
+      "canonical_key": "churn_proxy:slack:arr",
+      "canonical_key_status": "complete",
+      "event_key": "churn_proxy:9cf470b15230:20261210",
+      "required_field_proxy": {
+        "vendor_id": true,
+        "metric_name": true,
+        "metric_value": true,
+        "source": true
       },
       "required_field_gaps": []
     },
@@ -2025,432 +2855,6 @@
       "required_field_gaps": []
     },
     {
-      "source": "Spotify Premium Pricing",
-      "source_type": "browser",
-      "trust_tier": "T1_official",
-      "content_type": "pricing",
-      "collection_tier": "C3_html_js",
-      "producer_role": "vendor",
-      "info_purpose": [
-        "pricing",
-        "plan_change",
-        "billing"
-      ],
-      "event_model": "pricing_page_snapshot",
-      "title": "Spotify Premium (USA) - Try 3 months for $0",
-      "url": "https://www.spotify.com/premium",
-      "source_url": "https://www.spotify.com/premium",
-      "event_at": "2026-12-10T00:43:53.756352+00:00",
-      "subscription": [
-        "subscriber",
-        "plans",
-        "cancel",
-        "premium",
-        "plus",
-        "ad-free"
-      ],
-      "price": [
-        "free",
-        "premium"
-      ],
-      "plan_change": [],
-      "billing_policy": [],
-      "provider": [
-        "spotify",
-        "hulu",
-        "peloton"
-      ],
-      "service_type": [],
-      "source_signal": [
-        "billing",
-        "plan_change",
-        "pricing"
-      ],
-      "vendor_id": "spotify",
-      "vendor_name": "Spotify",
-      "plan_id": "premium",
-      "plan_name": "Premium",
-      "billing_cycle": "",
-      "region": "",
-      "currency": "USD",
-      "price_amount": 0.0,
-      "change_type": "",
-      "effective_date": "",
-      "app_id": "",
-      "rank": null,
-      "market": "",
-      "app_category": "",
-      "metric_name": "churn_proxy",
-      "metric_value": null,
-      "canonical_key": "subscription_plan:spotify:premium:usd",
-      "canonical_key_status": "complete",
-      "event_key": "pricing_page_snapshot:b724abf3e887:20261210",
-      "required_field_proxy": {
-        "vendor_id": true,
-        "plan_id": true,
-        "price": true,
-        "currency": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "Netflix Plans & Pricing",
-      "source_type": "browser",
-      "trust_tier": "T1_official",
-      "content_type": "pricing",
-      "collection_tier": "C3_html_js",
-      "producer_role": "vendor",
-      "info_purpose": [
-        "pricing",
-        "plan_change",
-        "billing"
-      ],
-      "event_model": "pricing_page_snapshot",
-      "title": "Plans and Pricing | Netflix Help Center",
-      "url": "https://www.netflix.com/pricing",
-      "source_url": "https://www.netflix.com/pricing",
-      "event_at": "2026-12-10T00:43:50.217736+00:00",
-      "subscription": [
-        "plan",
-        "plans",
-        "membership",
-        "member",
-        "cancel",
-        "monthly",
-        "annual",
-        "premium",
-        "ad-free"
-      ],
-      "price": [
-        "price",
-        "pricing",
-        "payment",
-        "billing",
-        "free",
-        "paid",
-        "premium"
-      ],
-      "plan_change": [
-        "ad-supported"
-      ],
-      "billing_policy": [
-        "billing"
-      ],
-      "provider": [
-        "netflix"
-      ],
-      "service_type": [],
-      "source_signal": [
-        "billing",
-        "plan_change",
-        "pricing"
-      ],
-      "vendor_id": "netflix",
-      "vendor_name": "Netflix",
-      "plan_id": "pricing-catalog",
-      "plan_name": "Pricing catalog",
-      "billing_cycle": "monthly",
-      "region": "",
-      "currency": "USD",
-      "price_amount": 8.99,
-      "change_type": "ad-supported",
-      "effective_date": "",
-      "app_id": "",
-      "rank": null,
-      "market": "",
-      "app_category": "",
-      "metric_name": "price_point",
-      "metric_value": 8.99,
-      "canonical_key": "subscription_plan:netflix:pricing-catalog:usd",
-      "canonical_key_status": "complete",
-      "event_key": "pricing_page_snapshot:6a584f76d3e3:20261210",
-      "required_field_proxy": {
-        "vendor_id": true,
-        "plan_id": true,
-        "price": true,
-        "currency": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "Apple App Store Top Free KR",
-      "source_type": "json",
-      "trust_tier": "T1_official",
-      "content_type": "ranking",
-      "collection_tier": "C4_api",
-      "producer_role": "marketplace",
-      "info_purpose": [
-        "app_store_ranking"
-      ],
-      "event_model": "app_store_ranking",
-      "title": "Google Gemini ranks #5 in KR App Store Top Free Apps",
-      "url": "https://apps.apple.com/kr/app/google-gemini/id6477489729",
-      "source_url": "https://apps.apple.com/kr/app/google-gemini/id6477489729",
-      "event_at": "2026-12-10T00:43:48+00:00",
-      "subscription": [],
-      "price": [
-        "free"
-      ],
-      "plan_change": [],
-      "billing_policy": [],
-      "provider": [
-        "gemini"
-      ],
-      "service_type": [],
-      "source_signal": [
-        "app_store_ranking"
-      ],
-      "vendor_id": "google",
-      "vendor_name": "Google",
-      "plan_id": "",
-      "plan_name": "",
-      "billing_cycle": "",
-      "region": "",
-      "currency": "",
-      "price_amount": null,
-      "change_type": "",
-      "effective_date": "",
-      "app_id": "6477489729",
-      "rank": 5,
-      "market": "KR",
-      "app_category": "top_free_apps",
-      "metric_name": "churn_proxy",
-      "metric_value": null,
-      "canonical_key": "app_store:kr:top_free_apps:6477489729",
-      "canonical_key_status": "complete",
-      "event_key": "app_store_ranking:1e242c194ab6:20261210",
-      "required_field_proxy": {
-        "app_id": true,
-        "rank": true,
-        "market": true,
-        "category": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "Apple App Store Top Free US",
-      "source_type": "json",
-      "trust_tier": "T1_official",
-      "content_type": "ranking",
-      "collection_tier": "C4_api",
-      "producer_role": "marketplace",
-      "info_purpose": [
-        "app_store_ranking"
-      ],
-      "event_model": "app_store_ranking",
-      "title": "ChatGPT ranks #4 in US App Store Top Free Apps",
-      "url": "https://apps.apple.com/us/app/chatgpt/id6448311069",
-      "source_url": "https://apps.apple.com/us/app/chatgpt/id6448311069",
-      "event_at": "2026-12-10T00:43:48+00:00",
-      "subscription": [],
-      "price": [
-        "free"
-      ],
-      "plan_change": [],
-      "billing_policy": [],
-      "provider": [
-        "openai",
-        "chatgpt"
-      ],
-      "service_type": [],
-      "source_signal": [
-        "app_store_ranking"
-      ],
-      "vendor_id": "openai-opco-llc",
-      "vendor_name": "OpenAI OpCo, LLC",
-      "plan_id": "",
-      "plan_name": "",
-      "billing_cycle": "",
-      "region": "",
-      "currency": "",
-      "price_amount": null,
-      "change_type": "",
-      "effective_date": "",
-      "app_id": "6448311069",
-      "rank": 4,
-      "market": "US",
-      "app_category": "top_free_apps",
-      "metric_name": "churn_proxy",
-      "metric_value": null,
-      "canonical_key": "app_store:us:top_free_apps:6448311069",
-      "canonical_key_status": "complete",
-      "event_key": "app_store_ranking:0387e9723012:20261210",
-      "required_field_proxy": {
-        "app_id": true,
-        "rank": true,
-        "market": true,
-        "category": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "Apple App Store Top Free US",
-      "source_type": "json",
-      "trust_tier": "T1_official",
-      "content_type": "ranking",
-      "collection_tier": "C4_api",
-      "producer_role": "marketplace",
-      "info_purpose": [
-        "app_store_ranking"
-      ],
-      "event_model": "app_store_ranking",
-      "title": "Claude by Anthropic ranks #8 in US App Store Top Free Apps",
-      "url": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
-      "source_url": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
-      "event_at": "2026-12-10T00:43:48+00:00",
-      "subscription": [],
-      "price": [
-        "free"
-      ],
-      "plan_change": [],
-      "billing_policy": [],
-      "provider": [
-        "claude"
-      ],
-      "service_type": [],
-      "source_signal": [
-        "app_store_ranking"
-      ],
-      "vendor_id": "anthropic-pbc",
-      "vendor_name": "Anthropic PBC",
-      "plan_id": "",
-      "plan_name": "",
-      "billing_cycle": "",
-      "region": "",
-      "currency": "",
-      "price_amount": null,
-      "change_type": "",
-      "effective_date": "",
-      "app_id": "6473753684",
-      "rank": 8,
-      "market": "US",
-      "app_category": "top_free_apps",
-      "metric_name": "churn_proxy",
-      "metric_value": null,
-      "canonical_key": "app_store:us:top_free_apps:6473753684",
-      "canonical_key_status": "complete",
-      "event_key": "app_store_ranking:cb3005078007:20261210",
-      "required_field_proxy": {
-        "app_id": true,
-        "rank": true,
-        "market": true,
-        "category": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "Apple App Store Top Free US",
-      "source_type": "json",
-      "trust_tier": "T1_official",
-      "content_type": "ranking",
-      "collection_tier": "C4_api",
-      "producer_role": "marketplace",
-      "info_purpose": [
-        "app_store_ranking"
-      ],
-      "event_model": "app_store_ranking",
-      "title": "Google Gemini ranks #10 in US App Store Top Free Apps",
-      "url": "https://apps.apple.com/us/app/google-gemini/id6477489729",
-      "source_url": "https://apps.apple.com/us/app/google-gemini/id6477489729",
-      "event_at": "2026-12-10T00:43:48+00:00",
-      "subscription": [],
-      "price": [
-        "free"
-      ],
-      "plan_change": [],
-      "billing_policy": [],
-      "provider": [
-        "gemini"
-      ],
-      "service_type": [],
-      "source_signal": [
-        "app_store_ranking"
-      ],
-      "vendor_id": "google",
-      "vendor_name": "Google",
-      "plan_id": "",
-      "plan_name": "",
-      "billing_cycle": "",
-      "region": "",
-      "currency": "",
-      "price_amount": null,
-      "change_type": "",
-      "effective_date": "",
-      "app_id": "6477489729",
-      "rank": 10,
-      "market": "US",
-      "app_category": "top_free_apps",
-      "metric_name": "churn_proxy",
-      "metric_value": null,
-      "canonical_key": "app_store:us:top_free_apps:6477489729",
-      "canonical_key_status": "complete",
-      "event_key": "app_store_ranking:9620d8775881:20261210",
-      "required_field_proxy": {
-        "app_id": true,
-        "rank": true,
-        "market": true,
-        "category": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "Apple App Store Top Free KR",
-      "source_type": "json",
-      "trust_tier": "T1_official",
-      "content_type": "ranking",
-      "collection_tier": "C4_api",
-      "producer_role": "marketplace",
-      "info_purpose": [
-        "app_store_ranking"
-      ],
-      "event_model": "app_store_ranking",
-      "title": "Claude by Anthropic ranks #3 in KR App Store Top Free Apps",
-      "url": "https://apps.apple.com/kr/app/claude-by-anthropic/id6473753684",
-      "source_url": "https://apps.apple.com/kr/app/claude-by-anthropic/id6473753684",
-      "event_at": "2026-12-10T00:43:48+00:00",
-      "subscription": [],
-      "price": [
-        "free"
-      ],
-      "plan_change": [],
-      "billing_policy": [],
-      "provider": [
-        "claude"
-      ],
-      "service_type": [],
-      "source_signal": [
-        "app_store_ranking"
-      ],
-      "vendor_id": "anthropic-pbc",
-      "vendor_name": "Anthropic PBC",
-      "plan_id": "",
-      "plan_name": "",
-      "billing_cycle": "",
-      "region": "",
-      "currency": "",
-      "price_amount": null,
-      "change_type": "",
-      "effective_date": "",
-      "app_id": "6473753684",
-      "rank": 3,
-      "market": "KR",
-      "app_category": "top_free_apps",
-      "metric_name": "churn_proxy",
-      "metric_value": null,
-      "canonical_key": "app_store:kr:top_free_apps:6473753684",
-      "canonical_key_status": "complete",
-      "event_key": "app_store_ranking:6ff32535ce98:20261210",
-      "required_field_proxy": {
-        "app_id": true,
-        "rank": true,
-        "market": true,
-        "category": true
-      },
-      "required_field_gaps": []
-    },
-    {
       "source": "Apple App Store Top Free KR",
       "source_type": "json",
       "trust_tier": "T1_official",
@@ -2498,117 +2902,6 @@
       "canonical_key": "app_store:kr:top_free_apps:324684580",
       "canonical_key_status": "complete",
       "event_key": "app_store_ranking:e55363ccf504:20261210",
-      "required_field_proxy": {
-        "app_id": true,
-        "rank": true,
-        "market": true,
-        "category": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "Apple App Store Top Free KR",
-      "source_type": "json",
-      "trust_tier": "T1_official",
-      "content_type": "ranking",
-      "collection_tier": "C4_api",
-      "producer_role": "marketplace",
-      "info_purpose": [
-        "app_store_ranking"
-      ],
-      "event_model": "app_store_ranking",
-      "title": "운전면허 PLUS - 운전면허 필기시험(2026최신판) ranks #13 in KR App Store Top Free Apps",
-      "url": "https://apps.apple.com/kr/app/%EC%9A%B4%EC%A0%84%EB%A9%B4%ED%97%88-plus-%EC%9A%B4%EC%A0%84%EB%A9%B4%ED%97%88-%ED%95%84%EA%B8%B0%EC%8B%9C%ED%97%98-2026%EC%B5%9C%EC%8B%A0%ED%8C%90/id644223359",
-      "source_url": "https://apps.apple.com/kr/app/%EC%9A%B4%EC%A0%84%EB%A9%B4%ED%97%88-plus-%EC%9A%B4%EC%A0%84%EB%A9%B4%ED%97%88-%ED%95%84%EA%B8%B0%EC%8B%9C%ED%97%98-2026%EC%B5%9C%EC%8B%A0%ED%8C%90/id644223359",
-      "event_at": "2026-12-10T00:43:48+00:00",
-      "subscription": [
-        "plus"
-      ],
-      "price": [
-        "free"
-      ],
-      "plan_change": [],
-      "billing_policy": [],
-      "provider": [],
-      "service_type": [],
-      "source_signal": [
-        "app_store_ranking"
-      ],
-      "vendor_id": "adrock-advertainment",
-      "vendor_name": "Adrock Advertainment",
-      "plan_id": "",
-      "plan_name": "",
-      "billing_cycle": "",
-      "region": "",
-      "currency": "",
-      "price_amount": null,
-      "change_type": "",
-      "effective_date": "",
-      "app_id": "644223359",
-      "rank": 13,
-      "market": "KR",
-      "app_category": "top_free_apps",
-      "metric_name": "percentage",
-      "metric_value": 4.0,
-      "canonical_key": "app_store:kr:top_free_apps:644223359",
-      "canonical_key_status": "complete",
-      "event_key": "app_store_ranking:7c11c5611df5:20261210",
-      "required_field_proxy": {
-        "app_id": true,
-        "rank": true,
-        "market": true,
-        "category": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "Apple App Store Top Free KR",
-      "source_type": "json",
-      "trust_tier": "T1_official",
-      "content_type": "ranking",
-      "collection_tier": "C4_api",
-      "producer_role": "marketplace",
-      "info_purpose": [
-        "app_store_ranking"
-      ],
-      "event_model": "app_store_ranking",
-      "title": "ChatGPT ranks #12 in KR App Store Top Free Apps",
-      "url": "https://apps.apple.com/kr/app/chatgpt/id6448311069",
-      "source_url": "https://apps.apple.com/kr/app/chatgpt/id6448311069",
-      "event_at": "2026-12-10T00:43:48+00:00",
-      "subscription": [],
-      "price": [
-        "free"
-      ],
-      "plan_change": [],
-      "billing_policy": [],
-      "provider": [
-        "openai",
-        "chatgpt"
-      ],
-      "service_type": [],
-      "source_signal": [
-        "app_store_ranking"
-      ],
-      "vendor_id": "openai-opco-llc",
-      "vendor_name": "OpenAI OpCo, LLC",
-      "plan_id": "",
-      "plan_name": "",
-      "billing_cycle": "",
-      "region": "",
-      "currency": "",
-      "price_amount": null,
-      "change_type": "",
-      "effective_date": "",
-      "app_id": "6448311069",
-      "rank": 12,
-      "market": "KR",
-      "app_category": "top_free_apps",
-      "metric_name": "churn_proxy",
-      "metric_value": null,
-      "canonical_key": "app_store:kr:top_free_apps:6448311069",
-      "canonical_key_status": "complete",
-      "event_key": "app_store_ranking:e4604ef87f10:20261210",
       "required_field_proxy": {
         "app_id": true,
         "rank": true,
@@ -2895,61 +3188,6 @@
         "app_store_ranking"
       ],
       "event_model": "app_store_ranking",
-      "title": "Spotify: Music and Podcasts ranks #17 in US App Store Top Free Apps",
-      "url": "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580",
-      "source_url": "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580",
-      "event_at": "2026-12-06T18:38:34+00:00",
-      "subscription": [],
-      "price": [
-        "free"
-      ],
-      "plan_change": [],
-      "billing_policy": [],
-      "provider": [
-        "spotify"
-      ],
-      "service_type": [],
-      "source_signal": [
-        "app_store_ranking"
-      ],
-      "vendor_id": "spotify",
-      "vendor_name": "Spotify",
-      "plan_id": "",
-      "plan_name": "",
-      "billing_cycle": "",
-      "region": "",
-      "currency": "",
-      "price_amount": null,
-      "change_type": "",
-      "effective_date": "",
-      "app_id": "324684580",
-      "rank": 17,
-      "market": "US",
-      "app_category": "top_free_apps",
-      "metric_name": "churn_proxy",
-      "metric_value": null,
-      "canonical_key": "app_store:us:top_free_apps:324684580",
-      "canonical_key_status": "complete",
-      "event_key": "app_store_ranking:d5757c5eab68:20261206",
-      "required_field_proxy": {
-        "app_id": true,
-        "rank": true,
-        "market": true,
-        "category": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "Apple App Store Top Free US",
-      "source_type": "json",
-      "trust_tier": "T1_official",
-      "content_type": "ranking",
-      "collection_tier": "C4_api",
-      "producer_role": "marketplace",
-      "info_purpose": [
-        "app_store_ranking"
-      ],
-      "event_model": "app_store_ranking",
       "title": "Netflix Game Controller ranks #11 in US App Store Top Free Apps",
       "url": "https://apps.apple.com/us/app/netflix-game-controller/id6447582581",
       "source_url": "https://apps.apple.com/us/app/netflix-game-controller/id6447582581",
@@ -2986,6 +3224,61 @@
       "canonical_key": "app_store:us:top_free_apps:6447582581",
       "canonical_key_status": "complete",
       "event_key": "app_store_ranking:c7c53f4fd66b:20261206",
+      "required_field_proxy": {
+        "app_id": true,
+        "rank": true,
+        "market": true,
+        "category": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "Apple App Store Top Free US",
+      "source_type": "json",
+      "trust_tier": "T1_official",
+      "content_type": "ranking",
+      "collection_tier": "C4_api",
+      "producer_role": "marketplace",
+      "info_purpose": [
+        "app_store_ranking"
+      ],
+      "event_model": "app_store_ranking",
+      "title": "Spotify: Music and Podcasts ranks #17 in US App Store Top Free Apps",
+      "url": "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580",
+      "source_url": "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580",
+      "event_at": "2026-12-06T18:38:34+00:00",
+      "subscription": [],
+      "price": [
+        "free"
+      ],
+      "plan_change": [],
+      "billing_policy": [],
+      "provider": [
+        "spotify"
+      ],
+      "service_type": [],
+      "source_signal": [
+        "app_store_ranking"
+      ],
+      "vendor_id": "spotify",
+      "vendor_name": "Spotify",
+      "plan_id": "",
+      "plan_name": "",
+      "billing_cycle": "",
+      "region": "",
+      "currency": "",
+      "price_amount": null,
+      "change_type": "",
+      "effective_date": "",
+      "app_id": "324684580",
+      "rank": 17,
+      "market": "US",
+      "app_category": "top_free_apps",
+      "metric_name": "churn_proxy",
+      "metric_value": null,
+      "canonical_key": "app_store:us:top_free_apps:324684580",
+      "canonical_key_status": "complete",
+      "event_key": "app_store_ranking:d5757c5eab68:20261206",
       "required_field_proxy": {
         "app_id": true,
         "rank": true,
@@ -3100,114 +3393,6 @@
         "category": true
       },
       "required_field_gaps": []
-    },
-    {
-      "source": "SaaStr",
-      "source_type": "rss",
-      "trust_tier": "T3_professional",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "churn_proxy",
-      "title": "20VC x SaaStr: Leopold’s 167-Page Comeback, OpenAI’s $1.25 Trillion Problem, ElevenLabs vs. Stripe, and Why Refounding in 2027 Is Late",
-      "url": "https://www.saastr.com/20vc-x-saastr-leopolds-167-page-comeback-openais-1-25-trillion-problem-elevenlabs-vs-stripe-and-why-refounding-in-2027-is-late",
-      "source_url": "https://www.saastr.com/20vc-x-saastr-leopolds-167-page-comeback-openais-1-25-trillion-problem-elevenlabs-vs-stripe-and-why-refounding-in-2027-is-late",
-      "event_at": "2026-12-03T07:18:27+00:00",
-      "subscription": [],
-      "price": [],
-      "plan_change": [],
-      "billing_policy": [],
-      "provider": [
-        "openai"
-      ],
-      "service_type": [
-        "churn"
-      ],
-      "source_signal": [
-        "churn_proxy"
-      ],
-      "vendor_id": "openai",
-      "vendor_name": "openai",
-      "plan_id": "",
-      "plan_name": "",
-      "billing_cycle": "",
-      "region": "",
-      "currency": "USD",
-      "price_amount": null,
-      "change_type": "",
-      "effective_date": "",
-      "app_id": "",
-      "rank": null,
-      "market": "",
-      "app_category": "",
-      "metric_name": "churn_proxy",
-      "metric_value": null,
-      "canonical_key": "churn_proxy:openai:churn_proxy",
-      "canonical_key_status": "complete",
-      "event_key": "churn_proxy:5b4e916a1d15:20261203",
-      "required_field_proxy": {
-        "vendor_id": true,
-        "metric_name": true,
-        "metric_value": false,
-        "source": true
-      },
-      "required_field_gaps": [
-        "metric_value"
-      ]
-    },
-    {
-      "source": "SaaStr",
-      "source_type": "rss",
-      "trust_tier": "T3_professional",
-      "content_type": "news",
-      "collection_tier": "C1_rss",
-      "producer_role": "",
-      "info_purpose": [],
-      "event_model": "churn_proxy",
-      "title": "5 Interesting Learnings from Snowflake at $7 Billion in Revenue Run-Rate: 43% Growth, Four Straight Quarters of Acceleration, and Just 19 Net New Hires",
-      "url": "https://www.saastr.com/5-interesting-learnings-from-snowflake-at-7-billion-in-revenue-run-rate-43-growth-four-straight-quarters-of-acceleration-and-just-19-net-new-hires",
-      "source_url": "https://www.saastr.com/5-interesting-learnings-from-snowflake-at-7-billion-in-revenue-run-rate-43-growth-four-straight-quarters-of-acceleration-and-just-19-net-new-hires",
-      "event_at": "2026-12-03T06:00:56+00:00",
-      "subscription": [],
-      "price": [
-        "revenue"
-      ],
-      "plan_change": [],
-      "billing_policy": [],
-      "provider": [],
-      "service_type": [
-        "b2b"
-      ],
-      "source_signal": [
-        "churn_proxy"
-      ],
-      "vendor_id": "saastr",
-      "vendor_name": "SaaStr",
-      "plan_id": "",
-      "plan_name": "",
-      "billing_cycle": "",
-      "region": "",
-      "currency": "USD",
-      "price_amount": null,
-      "change_type": "",
-      "effective_date": "",
-      "app_id": "",
-      "rank": null,
-      "market": "",
-      "app_category": "",
-      "metric_name": "growth_rate_percent",
-      "metric_value": 43.0,
-      "canonical_key": "churn_proxy:saastr:growth_rate_percent",
-      "canonical_key_status": "complete",
-      "event_key": "churn_proxy:7903e3fb460a:20261203",
-      "required_field_proxy": {
-        "vendor_id": true,
-        "metric_name": true,
-        "metric_value": true,
-        "source": true
-      },
-      "required_field_gaps": []
     }
   ],
   "daily_review_items": [
@@ -3238,16 +3423,6 @@
       "source": "SaaStr",
       "title": "I’m Done Investing in AI That Just Steals Software Budget. Show Me Deals 2x Bigger Than the Pre-AI Incumbents’",
       "canonical_key": "churn_proxy:saastr:churn_proxy",
-      "required_field_gaps": [
-        "metric_value"
-      ]
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "churn_proxy",
-      "source": "SaaStr",
-      "title": "20VC x SaaStr: Leopold’s 167-Page Comeback, OpenAI’s $1.25 Trillion Problem, ElevenLabs vs. Stripe, and Why Refounding in 2027 Is Late",
-      "canonical_key": "churn_proxy:openai:churn_proxy",
       "required_field_gaps": [
         "metric_value"
       ]
